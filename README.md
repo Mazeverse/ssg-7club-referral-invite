@@ -8,7 +8,14 @@ GitHub 저장소에 모든 파일을 업로드한 뒤 Vercel에서 해당 저장
 ## 초대 링크
 http://ssg.li/zJRAMagbmN
 
-## 배포 URL 확정 후 수정 권장
-- index.html의 canonical 태그 추가
-- og:url 추가
-- sitemap.xml의 <loc>를 실제 URL로 변경
+## 배포 URL
+https://ssg-7club-referral-invite.vercel.app/
+
+## 반영 완료
+- canonical URL
+- og:url
+- 절대경로 OG 이미지
+- sitemap.xml
+- robots.txt
+- 네이버 사이트 인증 코드
+- 구글 사이트 인증 코드
